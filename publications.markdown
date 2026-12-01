@@ -100,6 +100,13 @@ https://doi.org/doi:10.1007/s00180-019-00903-0) <br>
 
 ## Preprints
 
+- **Higher-order Yurinskii coupling** <br>
+[M. D. Cattaneo][mdcattaneo],
+[R. P. Masini][rpmasini]
+and [W. G. Underwood][wgunderwood],
+2026 <br>
+[arxiv:2611.41795](https://arxiv.org/abs/2611.41795) <br>
+
 - **Upgrading survival models with CARE** <br>
 [W. G. Underwood][wgunderwood],
 [H. W. J. Reeve][hwjreeve],
@@ -112,20 +119,14 @@ and [R. J. Samworth][rjsamworth],
 
 ## Working papers
 
-- **Higher-order Yurinskii coupling** <br>
-[M. D. Cattaneo][mdcattaneo],
-[R. P. Masini][rpmasini]
-and [W. G. Underwood][wgunderwood] <br>
-
-- **Manifold testing with diffusion models** <br>
-[W. G. Underwood][wgunderwood],
-[S. Kotekal][skotekal]
-and [R. J. Samworth][rjsamworth] <br>
-
 - **Optimal polyadic estimation** <br>
 [W. G. Underwood][wgunderwood] <br>
 
 ## Presentations and conferences
+
+- International Conference on Statistics and Data Science,
+Split,
+December 2026
 
 - Workshop on PhD Research in the Age of AI,
 University of Warwick,
