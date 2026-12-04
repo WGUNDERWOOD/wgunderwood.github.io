@@ -9,7 +9,7 @@ titled "Higher-order Yurinskii coupling"
 and coauthored with
 [Matias Cattaneo](https://mdcattaneo.github.io/)
 and
-[Ricardo Masini](https://anson.ucdavis.edu/~rmasini/bio.html).
+[Ricardo Masini](https://anson.ucdavis.edu/~rmasini/index.html).
 
 It can be found at
 [arXiv:2611.41795](https://arxiv.org/abs/2611.41795).

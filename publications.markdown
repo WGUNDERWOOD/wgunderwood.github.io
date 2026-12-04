@@ -253,7 +253,7 @@ and [PyPI](https://pypi.org/project/motifcluster/) <br>
 [mdcattaneo]: https://mdcattaneo.github.io/
 [yfeng]: https://sites.google.com/site/yingjieum/
 [aelliott]: https://www.turing.ac.uk/people/researchers/andrew-elliott
-[rpmasini]: https://anson.ucdavis.edu/~rmasini/bio.html
+[rpmasini]: https://anson.ucdavis.edu/~rmasini/index.html
 [jmklusowski]: https://klusowski.princeton.edu/
 [hwjreeve]: https://henryreeve.netlify.app/
 [oyfeng]: https://sites.google.com/view/oyfeng20/home
